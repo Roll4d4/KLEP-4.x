@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildProjectDirectory)/../NuGet.Config</RestoreConfigFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AnonymousCommunityChecks.cs;CommunityActivityChecks.cs;ObserverPerformanceChecks.cs;CommunityChecks.cs;CrossingRegressionChecks.cs;EconomicRegressionChecks.cs;LearningRegressionChecks.cs;WorldCommunityChecks.cs;KeyHistoryChecks.cs;PersonalLearningChecks.cs;ProcedureChecks.cs;WorldChecks.cs;ChoiceObserverChecks.cs;ContextComparisonChecks.cs;OpportunityValueChecks.cs;PlannerAttentionChecks.cs;PracticeEvidenceChecks.cs;RetainedAssociationChecks.cs;CommunityCatalogueChecks.cs;AssociationCommunityChecks.cs;WitnessBoundaryChecks.cs;WitnessChecks.cs;CompositionChecks.cs;TransparencyChecks.cs;ArchiveChecks.cs;ContextChecks.cs;Program.cs;DecisionChecks.cs;RecallChecks.cs;PoolSafetyChecks.cs;PoolChecks.cs" />
+    <ProjectReference Include="../Klep.csproj" />
+  </ItemGroup>
+</Project>
