@@ -9,6 +9,7 @@ using Roll4d4.Klep.Emotion;
 using Roll4d4.Klep.Ethics;
 using Roll4d4.Klep.Memory;
 
+ChoiceChecks.Run();
 DecisionChecks.Run();
 Console.WriteLine("V4 decision checks passed against the development assembly.");
 RecallChecks.Run();
