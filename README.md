@@ -1,4 +1,6 @@
-# KLEP 4.2.0 for C#
+# KLEP 4.3.0 for C#
+
+[Choice memory](Choice.md) covers the optional 4.3 API. See the [release notes](ReleaseNotes.md) for upgrade details.
 
 Unzip the standalone kit to a stable local directory. Install the .NET 10 SDK and .NET Standard 2.1 targeting pack locally to use the bundled projects. The NuGet configuration clears package feeds; there are no third-party dependencies.
 
